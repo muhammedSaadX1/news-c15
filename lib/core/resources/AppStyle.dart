@@ -4,23 +4,23 @@ import 'package:news_c15/core/resources/ColorManager.dart';
 
 class AppStyle{
   static ThemeData lightTheme = ThemeData(
-    tabBarTheme: TabBarTheme(
-      tabAlignment: TabAlignment.start,
-      unselectedLabelColor: ColorManager.lightPrimaryColor,
-      labelColor: ColorManager.lightPrimaryColor,
-      indicatorColor: ColorManager.lightPrimaryColor,
-      dividerHeight: 0,
-      unselectedLabelStyle: TextStyle(
-        fontSize: 14.sp,
-        fontWeight: FontWeight.w400,
-        color: ColorManager.lightPrimaryColor
-      ),
-      labelStyle: TextStyle(
-          fontSize: 16.sp,
-          fontWeight: FontWeight.w600,
-          color: ColorManager.lightPrimaryColor
-      )
-    ),
+    // tabBarTheme: TabBarTheme(
+    //   tabAlignment: TabAlignment.start,
+    //   unselectedLabelColor: ColorManager.lightPrimaryColor,
+    //   labelColor: ColorManager.lightPrimaryColor,
+    //   indicatorColor: ColorManager.lightPrimaryColor,
+    //   dividerHeight: 0,
+    //   unselectedLabelStyle: TextStyle(
+    //     fontSize: 14.sp,
+    //     fontWeight: FontWeight.w400,
+    //     color: ColorManager.lightPrimaryColor
+    //   ),
+    //   labelStyle: TextStyle(
+    //       fontSize: 16.sp,
+    //       fontWeight: FontWeight.w600,
+    //       color: ColorManager.lightPrimaryColor
+    //   )
+    // ),
     textTheme: TextTheme(
       titleMedium: TextStyle(
         fontSize: 20.sp,
